@@ -7,7 +7,6 @@ A RESTful API project developed to manage store operations and business data.
 - .NET
 - ASP.NET Core Web API
 - Entity Framework Core
-- SQL Server
 
 ## 📌 About the Project
 Store Management API is a backend project designed to manage store-related operations through API endpoints.
